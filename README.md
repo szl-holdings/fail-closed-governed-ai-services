@@ -1,3 +1,5 @@
+> **ARCHIVED — final state.** This repository is **archived** (2026-07-21, org rationalization pass). It is the frozen landing page and reproducibility package for the preprint (DOI [10.5281/zenodo.21332338](https://doi.org/10.5281/zenodo.21332338)); archival read-only state matches its purpose. Related living work lives in `szl-papers` and the platform monorepo.
+
 # Readiness Is Not Evidence
 
 ## Fail-Closed Epistemic Boundaries for Governed AI Services
